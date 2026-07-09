@@ -110,46 +110,46 @@ export default function CheckoutPage() {
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">First Name</label>
                         <input {...register('firstName')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.firstName && <p className="text-xs text-rose-500 mt-1">{errors.firstName.message}</p>}
+                        {errors.firstName && <p className="text-xs text-primary-500 mt-1">{errors.firstName.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">Last Name</label>
                         <input {...register('lastName')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.lastName && <p className="text-xs text-rose-500 mt-1">{errors.lastName.message}</p>}
+                        {errors.lastName && <p className="text-xs text-primary-500 mt-1">{errors.lastName.message}</p>}
                       </div>
                     </div>
                     <div className="grid grid-cols-2 gap-4 mb-4">
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">Email</label>
                         <input type="email" {...register('email')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.email && <p className="text-xs text-rose-500 mt-1">{errors.email.message}</p>}
+                        {errors.email && <p className="text-xs text-primary-500 mt-1">{errors.email.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">Phone</label>
                         <input type="tel" {...register('phone')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.phone && <p className="text-xs text-rose-500 mt-1">{errors.phone.message}</p>}
+                        {errors.phone && <p className="text-xs text-primary-500 mt-1">{errors.phone.message}</p>}
                       </div>
                     </div>
                     <div className="mb-4">
                       <label className="block text-sm font-medium text-text-primary mb-1.5">Address</label>
                       <input {...register('address')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                      {errors.address && <p className="text-xs text-rose-500 mt-1">{errors.address.message}</p>}
+                      {errors.address && <p className="text-xs text-primary-500 mt-1">{errors.address.message}</p>}
                     </div>
                     <div className="grid grid-cols-3 gap-4">
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">City</label>
                         <input {...register('city')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.city && <p className="text-xs text-rose-500 mt-1">{errors.city.message}</p>}
+                        {errors.city && <p className="text-xs text-primary-500 mt-1">{errors.city.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">State</label>
                         <input {...register('state')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.state && <p className="text-xs text-rose-500 mt-1">{errors.state.message}</p>}
+                        {errors.state && <p className="text-xs text-primary-500 mt-1">{errors.state.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-text-primary mb-1.5">ZIP Code</label>
                         <input {...register('zipCode')} className="w-full px-4 py-3 rounded-xl border border-primary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 text-sm bg-white" />
-                        {errors.zipCode && <p className="text-xs text-rose-500 mt-1">{errors.zipCode.message}</p>}
+                        {errors.zipCode && <p className="text-xs text-primary-500 mt-1">{errors.zipCode.message}</p>}
                       </div>
                     </div>
                   </div>

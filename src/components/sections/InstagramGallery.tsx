@@ -28,7 +28,7 @@ export default function InstagramGallery() {
           transition={{ duration: 0.5 }}
           className="mb-14 text-center"
         >
-          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-rose-400">
+          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-primary-400">
             Follow Us
           </span>
           <h2

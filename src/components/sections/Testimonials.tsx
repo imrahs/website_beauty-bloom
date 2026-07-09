@@ -43,7 +43,7 @@ export default function Testimonials() {
           transition={{ duration: 0.5 }}
           className="mb-14 text-center"
         >
-          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-rose-400">
+          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-primary-400">
             Testimonials
           </span>
           <h2
@@ -62,17 +62,17 @@ export default function Testimonials() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -30 }}
               transition={{ duration: 0.5, ease: 'easeOut' as const }}
-              className="relative rounded-3xl bg-white/70 backdrop-blur-xl border border-rose-100/30 p-8 shadow-xl shadow-rose-100/20 md:p-12"
+              className="relative rounded-3xl bg-white/70 backdrop-blur-xl border border-primary-100/30 p-8 shadow-xl shadow-primary-100/20 md:p-12"
             >
               <MessageCircle
                 size={40}
-                className="absolute top-6 left-6 text-rose-200/50"
+                className="absolute top-6 left-6 text-primary-200/50"
               />
               <div className="flex flex-col items-center text-center">
                 <motion.img
                   src={review.avatar}
                   alt={review.name}
-                  className="mb-4 h-20 w-20 rounded-full border-2 border-rose-200 object-cover shadow-md"
+                  className="mb-4 h-20 w-20 rounded-full border-2 border-primary-200 object-cover shadow-md"
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
                   transition={{ type: 'spring', stiffness: 200, damping: 15 }}
@@ -90,7 +90,7 @@ export default function Testimonials() {
                       size={18}
                       className={
                         i < review.rating
-                          ? 'fill-amber-400 text-amber-400'
+                          ? 'fill-yellow-400 text-yellow-400'
                           : 'text-gray-200'
                       }
                     />
@@ -110,7 +110,7 @@ export default function Testimonials() {
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={prev}
-              className="rounded-full bg-white p-3 shadow-md transition-colors hover:bg-rose-50"
+              className="rounded-full bg-white p-3 shadow-md transition-colors hover:bg-primary-50"
               aria-label="Previous testimonial"
             >
               <ChevronLeft size={20} className="text-gray-600" />
@@ -124,8 +124,8 @@ export default function Testimonials() {
                   onClick={() => setCurrent(i)}
                   className={`h-2 rounded-full transition-all duration-300 ${
                     i === current
-                      ? 'w-8 bg-rose-400'
-                      : 'w-2 bg-rose-200'
+                      ? 'w-8 bg-primary-400'
+                      : 'w-2 bg-primary-200'
                   }`}
                   aria-label={`Go to review ${i + 1}`}
                 />
@@ -135,7 +135,7 @@ export default function Testimonials() {
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={next}
-              className="rounded-full bg-white p-3 shadow-md transition-colors hover:bg-rose-50"
+              className="rounded-full bg-white p-3 shadow-md transition-colors hover:bg-primary-50"
               aria-label="Next testimonial"
             >
               <ChevronRight size={20} className="text-gray-600" />

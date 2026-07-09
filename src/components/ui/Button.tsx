@@ -27,10 +27,10 @@ interface ButtonProps {
 
 const variants = {
   primary:
-    'bg-gradient-to-r from-rose-400 to-peach-300 text-white shadow-lg shadow-rose-200/50 hover:shadow-xl hover:shadow-rose-300/50',
+    'bg-gradient-to-r from-primary-400 to-primary-300 text-white shadow-lg shadow-primary-200/50 hover:shadow-xl hover:shadow-primary-300/50',
   secondary:
-    'border-2 border-rose-300 text-rose-600 hover:bg-rose-50 hover:border-rose-400',
-  ghost: 'text-gray-600 hover:bg-rose-50/50 hover:text-rose-500',
+    'border-2 border-primary-300 text-primary-600 hover:bg-primary-50 hover:border-primary-400',
+  ghost: 'text-gray-600 hover:bg-primary-50/50 hover:text-primary-500',
   dark: 'bg-gray-900 text-white hover:bg-gray-800 shadow-lg',
 };
 

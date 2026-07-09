@@ -57,7 +57,7 @@ export default function HomePage() {
                   <div className="w-8 h-8 rounded-full border-2 border-white bg-primary-500 flex items-center justify-center text-xs font-bold text-white">2k+</div>
                 </div>
                 <div>
-                  <div className="flex items-center gap-1">{[1, 2, 3, 4, 5].map((s) => <Star key={s} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />)}</div>
+                  <div className="flex items-center gap-1">{[1, 2, 3, 4, 5].map((s) => <Star key={s} className="w-3.5 h-3.5 fill-yellow-400 text-yellow-400" />)}</div>
                   <p className="text-sm text-text-muted">Rated 4.9 by 2,000+ happy customers</p>
                 </div>
               </div>
@@ -118,8 +118,8 @@ export default function HomePage() {
                 <Link href={`/products/${product.id}`} className="group block bg-white rounded-2xl overflow-hidden border border-primary-100/50 hover:shadow-xl transition-all duration-300">
                   <div className="relative aspect-square overflow-hidden bg-primary-50/50">
                     <img src={product.image} alt={product.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                    {product.originalPrice && <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-rose/90 text-white text-xs font-semibold">-{Math.round((1 - product.price / product.originalPrice) * 100)}%</span>}
-                    {product.tags.includes('best-seller') && <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-amber-400/90 text-white text-xs font-semibold">Best Seller</span>}
+                    {product.originalPrice && <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-500/90 text-white text-xs font-semibold">-{Math.round((1 - product.price / product.originalPrice) * 100)}%</span>}
+                    {product.tags.includes('best-seller') && <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-yellow-400/90 text-white text-xs font-semibold">Best Seller</span>}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     <div className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <div className="w-10 h-10 rounded-full bg-white shadow-lg flex items-center justify-center hover:bg-primary-500 hover:text-white transition-colors"><Heart className="w-4 h-4" /></div>
@@ -127,7 +127,7 @@ export default function HomePage() {
                   </div>
                   <div className="p-4">
                     <div className="flex items-center gap-1 mb-1">
-                      {Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3.5 h-3.5 ${s < Math.floor(product.rating) ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200'}`} />)}
+                      {Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3.5 h-3.5 ${s < Math.floor(product.rating) ? 'fill-yellow-400 text-yellow-400' : 'fill-gray-200 text-gray-200'}`} />)}
                       <span className="text-xs text-text-muted ml-1">({product.reviewCount})</span>
                     </div>
                     <h3 className="font-heading text-base font-semibold text-text-primary mb-1 group-hover:text-primary-500 transition-colors">{product.name}</h3>
@@ -174,9 +174,9 @@ export default function HomePage() {
               <h2 className="font-heading text-4xl sm:text-5xl font-bold text-text-primary mb-4">Summer&apos;s Finest Blooms</h2>
               <p className="text-text-secondary mb-8 leading-relaxed">Our summer collection features the season&apos;s most vibrant and fragrant flowers — handpicked at dawn, arranged with artistry.</p>
               <div className="flex flex-wrap gap-4 mb-8">
-                <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-primary-100"><div className="w-2 h-2 rounded-full bg-rose-400" /><span className="text-sm text-text-secondary">Sunflowers</span></div>
+                <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-primary-100"><div className="w-2 h-2 rounded-full bg-primary-400" /><span className="text-sm text-text-secondary">Sunflowers</span></div>
                 <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-primary-100"><div className="w-2 h-2 rounded-full bg-primary-400" /><span className="text-sm text-text-secondary">Peonies</span></div>
-                <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-primary-100"><div className="w-2 h-2 rounded-full bg-amber-400" /><span className="text-sm text-text-secondary">Dahlias</span></div>
+                <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-primary-100"><div className="w-2 h-2 rounded-full bg-yellow-400" /><span className="text-sm text-text-secondary">Dahlias</span></div>
               </div>
               <Link href="/shop?category=congratulations" className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-primary-500 to-primary-600 text-white font-medium shadow-lg hover:shadow-xl transition-all duration-300">
                 Shop Seasonal <ArrowRight className="w-4 h-4" />
@@ -223,7 +223,7 @@ export default function HomePage() {
                   <img src={review.avatar} alt={review.name} className="w-12 h-12 rounded-full object-cover" />
                   <div>
                     <h4 className="font-semibold text-sm text-text-primary">{review.name}</h4>
-                    <div className="flex items-center gap-0.5">{Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3 h-3 ${s < review.rating ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200'}`} />)}</div>
+                    <div className="flex items-center gap-0.5">{Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3 h-3 ${s < review.rating ? 'fill-yellow-400 text-yellow-400' : 'fill-gray-200 text-gray-200'}`} />)}</div>
                   </div>
                 </div>
                 <p className="text-sm text-text-secondary leading-relaxed">&ldquo;{review.text}&rdquo;</p>

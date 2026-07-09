@@ -80,7 +80,7 @@ export default function CartPage() {
                           </Link>
                           <p className="text-xs text-text-muted capitalize">{item.product.category}</p>
                         </div>
-                        <button onClick={() => removeItem(item.product.id)} className="p-1 text-text-muted hover:text-rose-500 transition-colors cursor-pointer">
+                        <button onClick={() => removeItem(item.product.id)} className="p-1 text-text-muted hover:text-primary-500 transition-colors cursor-pointer">
                           <Trash2 className="w-4 h-4" />
                         </button>
                       </div>

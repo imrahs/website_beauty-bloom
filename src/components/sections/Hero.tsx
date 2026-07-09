@@ -72,7 +72,7 @@ export default function Hero() {
           style={{ fontFamily: "'Playfair Display', serif", textShadow: '0 2px 20px rgba(0,0,0,0.15)' }}
         >
           Flowers That Speak{' '}
-          <span className="bg-gradient-to-r from-rose-200 to-amber-200 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-blue-200 to-cyan-200 bg-clip-text text-transparent">
             From The Heart
           </span>
         </motion.h1>
@@ -89,7 +89,7 @@ export default function Hero() {
           variants={itemVariants}
           className="flex flex-col items-center justify-center gap-4 sm:flex-row"
         >
-          <Button variant="primary" size="lg" className="shadow-xl shadow-rose-500/30">
+          <Button variant="primary" size="lg" className="shadow-xl shadow-primary-500/30">
             Shop Collection
           </Button>
           <Button

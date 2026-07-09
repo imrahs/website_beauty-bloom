@@ -21,7 +21,7 @@ export default function Newsletter() {
   return (
     <section className="relative overflow-hidden py-24">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-rose-50 via-peach-50 to-white" />
+      <div className="absolute inset-0 bg-gradient-to-br from-primary-50 via-primary-50 to-white" />
       <FloatingFlowers />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -30,7 +30,7 @@ export default function Newsletter() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, ease: 'easeOut' as const }}
-          className="mx-auto max-w-2xl rounded-3xl bg-white/70 backdrop-blur-2xl border border-white/30 p-8 text-center shadow-2xl shadow-rose-200/20 sm:p-12"
+          className="mx-auto max-w-2xl rounded-3xl bg-white/70 backdrop-blur-2xl border border-white/30 p-8 text-center shadow-2xl shadow-primary-200/20 sm:p-12"
         >
           {!submitted ? (
             <>
@@ -39,7 +39,7 @@ export default function Newsletter() {
                 animate={{ scale: 1 }}
                 transition={{ type: 'spring', stiffness: 200, damping: 15 }}
               >
-                <Mail size={48} className="mx-auto mb-4 text-rose-400" />
+                <Mail size={48} className="mx-auto mb-4 text-primary-400" />
               </motion.div>
               <h2
                 className="mb-3 text-3xl font-bold text-gray-800 md:text-4xl"
@@ -62,7 +62,7 @@ export default function Newsletter() {
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="Enter your email"
                     required
-                    className="w-full rounded-full border border-rose-200 bg-white/80 py-3 pl-12 pr-4 text-sm text-gray-800 placeholder-gray-400 backdrop-blur-sm transition-all focus:border-rose-400 focus:outline-none focus:ring-2 focus:ring-rose-300/30"
+                    className="w-full rounded-full border border-primary-200 bg-white/80 py-3 pl-12 pr-4 text-sm text-gray-800 placeholder-gray-400 backdrop-blur-sm transition-all focus:border-primary-400 focus:outline-none focus:ring-2 focus:ring-primary-300/30"
                   />
                 </div>
                 <Button variant="primary" type="submit" className="flex-shrink-0">
@@ -104,7 +104,7 @@ export default function Newsletter() {
                   >
                     <Sparkles
                       size={20}
-                      className={`text-${['rose-400', 'amber-400', 'rose-300'][i]}`}
+                      className={`text-${['primary-400', 'yellow-400', 'primary-300'][i]}`}
                     />
                   </motion.div>
                 ))}

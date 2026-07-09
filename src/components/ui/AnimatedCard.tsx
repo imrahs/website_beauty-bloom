@@ -34,7 +34,7 @@ export default function AnimatedCard({
       className={cn(
         'group relative overflow-hidden rounded-2xl transition-shadow duration-300',
         glass &&
-          'bg-white/60 backdrop-blur-xl border border-white/20 shadow-lg shadow-rose-100/20 hover:shadow-xl hover:shadow-rose-200/30',
+          'bg-white/60 backdrop-blur-xl border border-white/20 shadow-lg shadow-primary-100/20 hover:shadow-xl hover:shadow-primary-200/30',
         !glass && 'bg-white shadow-md hover:shadow-lg',
         className,
       )}

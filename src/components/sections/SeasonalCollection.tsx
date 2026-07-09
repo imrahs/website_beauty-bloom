@@ -44,7 +44,7 @@ export default function SeasonalCollection() {
           transition={{ duration: 0.5 }}
           className="mb-14 text-center"
         >
-          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-rose-400">
+          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-primary-400">
             Seasonal Collection
           </span>
           <h2
@@ -73,7 +73,7 @@ export default function SeasonalCollection() {
                     image={product.image}
                     imageAlt={product.name}
                     badge={
-                      <span className="rounded-full bg-rose-500/90 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                      <span className="rounded-full bg-primary-500/90 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
                         Featured
                       </span>
                     }
@@ -89,7 +89,7 @@ export default function SeasonalCollection() {
                       {product.description}
                     </p>
                     <div className="mt-3 flex items-center justify-between">
-                      <span className="text-lg font-bold text-rose-500">
+                      <span className="text-lg font-bold text-primary-500">
                         ${product.price.toFixed(2)}
                       </span>
                       {product.originalPrice && (
@@ -142,8 +142,8 @@ export default function SeasonalCollection() {
               onClick={() => setCurrentIndex(i)}
               className={`h-2 rounded-full transition-all duration-300 ${
                 i === currentIndex
-                  ? 'w-8 bg-rose-400'
-                  : 'w-2 bg-rose-200'
+                  ? 'w-8 bg-primary-400'
+                  : 'w-2 bg-primary-200'
               }`}
               aria-label={`Go to slide ${i + 1}`}
             />

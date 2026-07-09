@@ -11,9 +11,7 @@ Think like Apple, Airbnb, Aesop, Gucci, Bloom & Wild, and premium floral brands.
 The website should feel expensive, modern, beautiful, clean, and memorable.
 
 ======================================================
-
 DESIGN GOALS
-
 ======================================================
 
 The website should immediately communicate:

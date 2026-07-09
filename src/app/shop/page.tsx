@@ -144,7 +144,7 @@ export default function ShopPage() {
                       <div className="relative aspect-square overflow-hidden bg-primary-50/50">
                         <img src={product.image} alt={product.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                         {product.originalPrice && (
-                          <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-rose/90 text-white text-xs font-semibold">-{Math.round((1 - product.price / product.originalPrice) * 100)}%</span>
+                          <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-500/90 text-white text-xs font-semibold">-{Math.round((1 - product.price / product.originalPrice) * 100)}%</span>
                         )}
                         <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                         <div className="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -155,7 +155,7 @@ export default function ShopPage() {
                         <p className="text-xs text-text-muted uppercase tracking-wider mb-1">{product.category}</p>
                         <h3 className="font-heading text-base font-semibold text-text-primary mb-1 group-hover:text-primary-500 transition-colors">{product.name}</h3>
                         <div className="flex items-center gap-1 mb-2">
-                          {Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3 h-3 ${s < Math.floor(product.rating) ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200'}`} />)}
+                          {Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3 h-3 ${s < Math.floor(product.rating) ? 'fill-yellow-400 text-yellow-400' : 'fill-gray-200 text-gray-200'}`} />)}
                           <span className="text-xs text-text-muted ml-1">({product.reviewCount})</span>
                         </div>
                         <div className="flex items-center gap-2">

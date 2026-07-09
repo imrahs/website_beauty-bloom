@@ -62,7 +62,7 @@ function AnimatedCounter({ target, suffix = '' }: { target: number; suffix?: str
   }, [inView, target]);
 
   return (
-    <span ref={ref} className="text-3xl font-bold text-rose-500">
+    <span ref={ref} className="text-3xl font-bold text-primary-500">
       {count}
       {suffix}
     </span>
@@ -89,7 +89,7 @@ export default function WhyChooseUs() {
           transition={{ duration: 0.5 }}
           className="mb-14 text-center"
         >
-          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-rose-400">
+          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-primary-400">
             Why Choose Us
           </span>
           <h2
@@ -107,8 +107,8 @@ export default function WhyChooseUs() {
               <AnimatedCard key={item.title} glass delay={i * 0.1}>
                 <div className="flex flex-col items-center text-center">
                   {Icon && (
-                    <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-rose-50 to-peach-50">
-                      <Icon className="text-rose-400" size={26} />
+                    <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-50 to-primary-50">
+                      <Icon className="text-primary-400" size={26} />
                     </div>
                   )}
                   <AnimatedCounter target={item.counter} suffix={item.suffix} />

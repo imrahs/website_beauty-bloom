@@ -69,7 +69,7 @@ export default function ProductDetailPage() {
               <img src={product.image} alt={product.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
               {product.originalPrice && (
-                <span className="absolute top-4 left-4 px-4 py-1.5 rounded-full bg-rose/90 text-white text-sm font-semibold">
+                <span className="absolute top-4 left-4 px-4 py-1.5 rounded-full bg-primary-500/90 text-white text-sm font-semibold">
                   -{Math.round((1 - product.price / product.originalPrice) * 100)}% Off
                 </span>
               )}
@@ -91,7 +91,7 @@ export default function ProductDetailPage() {
             <div className="flex items-center gap-4 mb-6">
               <div className="flex items-center gap-1">
                 {Array.from({ length: 5 }).map((_, s) => (
-                  <Star key={s} className={`w-5 h-5 ${s < Math.floor(product.rating) ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200'}`} />
+                  <Star key={s} className={`w-5 h-5 ${s < Math.floor(product.rating) ? 'fill-yellow-400 text-yellow-400' : 'fill-gray-200 text-gray-200'}`} />
                 ))}
               </div>
               <span className="text-sm text-text-muted">{product.rating} ({product.reviewCount} reviews)</span>
@@ -210,7 +210,7 @@ export default function ProductDetailPage() {
                       <img src={rev.avatar} alt={rev.name} className="w-10 h-10 rounded-full object-cover" />
                       <div>
                         <h4 className="font-semibold text-sm text-text-primary">{rev.name}</h4>
-                        <div className="flex items-center gap-0.5">{Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3 h-3 ${s < rev.rating ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200'}`} />)}</div>
+                        <div className="flex items-center gap-0.5">{Array.from({ length: 5 }).map((_, s) => <Star key={s} className={`w-3 h-3 ${s < rev.rating ? 'fill-yellow-400 text-yellow-400' : 'fill-gray-200 text-gray-200'}`} />)}</div>
                       </div>
                     </div>
                     <p className="text-sm text-text-secondary">&ldquo;{rev.text}&rdquo;</p>

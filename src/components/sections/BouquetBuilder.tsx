@@ -122,7 +122,7 @@ export default function BouquetBuilder() {
           transition={{ duration: 0.5 }}
           className="mb-14 text-center"
         >
-          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-rose-400">
+          <span className="mb-3 inline-block text-sm font-medium tracking-widest uppercase text-primary-400">
             Customize
           </span>
           <h2
@@ -137,12 +137,12 @@ export default function BouquetBuilder() {
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="mx-auto max-w-lg rounded-3xl bg-gradient-to-br from-rose-50 to-peach-50 p-8 text-center shadow-xl shadow-rose-100/50"
+            className="mx-auto max-w-lg rounded-3xl bg-gradient-to-br from-primary-50 to-primary-50 p-8 text-center shadow-xl shadow-primary-100/50"
           >
             <CheckCircle size={48} className="mx-auto mb-4 text-green-500" />
             <h3 className="text-2xl font-bold text-gray-800">Your Bouquet is Ready!</h3>
             <p className="mt-2 text-gray-500">
-              Total: <span className="text-2xl font-bold text-rose-500">${totalPrice.toFixed(2)}</span>
+              Total: <span className="text-2xl font-bold text-primary-500">${totalPrice.toFixed(2)}</span>
             </p>
             <Button variant="primary" size="lg" className="mt-6">
               <ShoppingBag size={18} />
@@ -154,7 +154,7 @@ export default function BouquetBuilder() {
                 setSelections({});
                 setSelected(null);
               }}
-              className="mt-4 block w-full text-sm text-gray-400 underline transition-colors hover:text-rose-500"
+              className="mt-4 block w-full text-sm text-gray-400 underline transition-colors hover:text-primary-500"
             >
               Start Over
             </button>
@@ -176,7 +176,7 @@ export default function BouquetBuilder() {
                       className={cn(
                         'flex w-full items-center gap-4 rounded-2xl p-4 text-left transition-all duration-300',
                         isActive &&
-                          'bg-gradient-to-r from-rose-50 to-transparent border border-rose-100 shadow-sm',
+                          'bg-gradient-to-r from-primary-50 to-transparent border border-primary-100 shadow-sm',
                         isDone && !isActive && 'opacity-70',
                         !isDone && !isActive && 'opacity-50',
                       )}
@@ -187,7 +187,7 @@ export default function BouquetBuilder() {
                           isDone
                             ? 'bg-green-500 text-white'
                             : isActive
-                              ? 'bg-rose-400 text-white'
+                              ? 'bg-primary-400 text-white'
                               : 'bg-gray-100 text-gray-400',
                         )}
                       >
@@ -205,9 +205,9 @@ export default function BouquetBuilder() {
                   );
                 })}
                 {/* Live Price */}
-                <div className="mt-6 rounded-2xl bg-white/80 p-4 text-center backdrop-blur-sm border border-rose-100/50 shadow-sm">
+                <div className="mt-6 rounded-2xl bg-white/80 p-4 text-center backdrop-blur-sm border border-primary-100/50 shadow-sm">
                   <p className="text-xs text-gray-400 uppercase">Estimated Total</p>
-                  <p className="text-2xl font-bold text-rose-500">
+                  <p className="text-2xl font-bold text-primary-500">
                     ${totalPrice.toFixed(2)}
                   </p>
                 </div>
@@ -225,7 +225,7 @@ export default function BouquetBuilder() {
                   transition={{ duration: 0.4, ease: 'easeOut' as const }}
                 >
                   <div className="mb-6 flex items-center gap-3">
-                    <currentStep.icon size={24} className="text-rose-400" />
+                    <currentStep.icon size={24} className="text-primary-400" />
                     <h3 className="text-2xl font-bold text-gray-800">
                       {currentStep.title}
                     </h3>
@@ -250,8 +250,8 @@ export default function BouquetBuilder() {
                           className={cn(
                             'relative overflow-hidden rounded-2xl border-2 p-5 text-center transition-all duration-300',
                             isSelected
-                              ? 'border-rose-400 bg-rose-50/50 shadow-lg shadow-rose-100/50'
-                              : 'border-gray-100 bg-white/60 hover:border-rose-200 hover:shadow-md',
+                              ? 'border-primary-400 bg-primary-50/50 shadow-lg shadow-primary-100/50'
+                              : 'border-gray-100 bg-white/60 hover:border-primary-200 hover:shadow-md',
                           )}
                         >
                           {opt.image && (
@@ -277,7 +277,7 @@ export default function BouquetBuilder() {
                               animate={{ scale: 1 }}
                               className="absolute top-2 right-2"
                             >
-                              <CheckCircle size={20} className="text-rose-500" />
+                              <CheckCircle size={20} className="text-primary-500" />
                             </motion.div>
                           )}
                         </motion.button>

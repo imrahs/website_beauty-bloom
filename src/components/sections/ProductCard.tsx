@@ -28,7 +28,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
       whileHover={{ y: -8 }}
       onHoverStart={() => setIsHovered(true)}
       onHoverEnd={() => setIsHovered(false)}
-      className="group relative overflow-hidden rounded-2xl bg-white shadow-md shadow-gray-100/50 transition-shadow duration-300 hover:shadow-xl hover:shadow-rose-100/30"
+      className="group relative overflow-hidden rounded-2xl bg-white shadow-md shadow-gray-100/50 transition-shadow duration-300 hover:shadow-xl hover:shadow-primary-100/30"
     >
       {/* Image Container */}
       <div className="relative h-64 overflow-hidden rounded-t-2xl">
@@ -43,7 +43,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
         {/* Badges */}
         <div className="absolute top-3 left-3 flex flex-col gap-2">
           {product.tags.includes('best-seller') && (
-            <span className="rounded-full bg-rose-500 px-3 py-1 text-xs font-medium text-white shadow-sm">
+            <span className="rounded-full bg-primary-500 px-3 py-1 text-xs font-medium text-white shadow-sm">
               Best Seller
             </span>
           )}
@@ -77,7 +77,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="flex items-center gap-1.5 rounded-full bg-white/90 px-4 py-2 text-xs font-medium text-gray-700 backdrop-blur-sm shadow-lg transition-colors hover:bg-rose-500 hover:text-white"
+              className="flex items-center gap-1.5 rounded-full bg-white/90 px-4 py-2 text-xs font-medium text-gray-700 backdrop-blur-sm shadow-lg transition-colors hover:bg-primary-500 hover:text-white"
             >
               <ShoppingCart size={14} />
               Add to Cart
@@ -85,7 +85,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-2 text-xs font-medium text-gray-700 backdrop-blur-sm shadow-lg transition-colors hover:bg-rose-50"
+              className="flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-2 text-xs font-medium text-gray-700 backdrop-blur-sm shadow-lg transition-colors hover:bg-primary-50"
             >
               <Eye size={14} />
               Quick View
@@ -97,7 +97,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
         <motion.button
           whileHover={{ scale: 1.15 }}
           whileTap={{ scale: 0.9 }}
-          className="absolute top-3 right-12 flex h-8 w-8 items-center justify-center rounded-full bg-white/80 text-gray-400 backdrop-blur-sm shadow-sm transition-colors hover:bg-rose-50 hover:text-rose-500"
+          className="absolute top-3 right-12 flex h-8 w-8 items-center justify-center rounded-full bg-white/80 text-gray-400 backdrop-blur-sm shadow-sm transition-colors hover:bg-primary-50 hover:text-primary-500"
         >
           <Heart size={16} />
         </motion.button>
@@ -123,7 +123,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
               size={14}
               className={
                 i < Math.floor(product.rating)
-                  ? 'fill-amber-400 text-amber-400'
+                  ? 'fill-yellow-400 text-yellow-400'
                   : 'text-gray-200'
               }
             />
@@ -141,7 +141,7 @@ export default function ProductCard({ product, index = 0 }: ProductCardProps) {
         {/* Price */}
         <div className="mt-3 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="text-xl font-bold text-rose-500">
+            <span className="text-xl font-bold text-primary-500">
               ${product.price.toFixed(2)}
             </span>
             {product.originalPrice && (
