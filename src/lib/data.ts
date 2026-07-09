@@ -1,0 +1,265 @@
+import type { Product, Category, Review, NavigationItem, FooterLink, WhyChooseItem } from './types';
+
+export const navigation: NavigationItem[] = [
+  { label: 'Home', href: '/' },
+  {
+    label: 'Shop',
+    href: '/shop',
+    children: [
+      { label: 'All Bouquets', href: '/shop' },
+      { label: 'Birthday', href: '/shop?category=birthday' },
+      { label: 'Anniversary', href: '/shop?category=anniversary' },
+      { label: 'Love & Romance', href: '/shop?category=love' },
+      { label: 'Sympathy', href: '/shop?category=sympathy' },
+      { label: 'Wedding', href: '/shop?category=wedding' },
+      { label: 'Graduation', href: '/shop?category=graduation' },
+    ],
+  },
+  { label: 'Categories', href: '/categories' },
+  { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
+];
+
+export const categories: Category[] = [
+  { id: 'birthday', name: 'Birthday', description: 'Celebrate with vibrant blooms', icon: '🎂', color: '#f472b6' },
+  { id: 'anniversary', name: 'Anniversary', description: 'Romantic arrangements for your special day', icon: '💍', color: '#ec4899' },
+  { id: 'love', name: 'Love & Romance', description: 'Express your feelings with roses', icon: '❤️', color: '#e11d48' },
+  { id: 'congratulations', name: 'Congratulations', description: 'Celebrate achievements in style', icon: '🎉', color: '#f59e0b' },
+  { id: 'sympathy', name: 'Sympathy', description: 'Gentle expressions of care', icon: '🕊️', color: '#a78bfa' },
+  { id: 'wedding', name: 'Wedding', description: 'Elegant floral arrangements', icon: '💐', color: '#f9a8d4' },
+  { id: 'mothers-day', name: "Mother's Day", description: 'Show mom how much you care', icon: '🌷', color: '#fb7185' },
+  { id: 'graduation', name: 'Graduation', description: 'Congratulate their success', icon: '🎓', color: '#6366f1' },
+];
+
+export const bestSellingBouquets: Product[] = [
+  {
+    id: 'bloom-001',
+    name: 'Eternal Rose Garden',
+    description: 'A stunning arrangement of 24 premium roses in blush and cream tones, wrapped in elegant silk.',
+    price: 89.99,
+    originalPrice: 119.99,
+    rating: 4.9,
+    reviewCount: 256,
+    image: 'https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600&q=80',
+    tags: ['best-seller', 'discount'],
+    category: 'love',
+  },
+  {
+    id: 'bloom-002',
+    name: 'Sunshine Delight',
+    description: 'Bright sunflowers and yellow gerberas arranged to bring warmth to any room.',
+    price: 64.99,
+    rating: 4.8,
+    reviewCount: 189,
+    image: 'https://images.unsplash.com/photo-1599749002496-4ce47a1f5eb4?w=600&q=80',
+    tags: ['popular'],
+    category: 'birthday',
+  },
+  {
+    id: 'bloom-003',
+    name: 'Lavender Dreams',
+    description: 'A calming mix of lavender, purple statice, and white wax flowers in a rustic wrap.',
+    price: 54.99,
+    originalPrice: 69.99,
+    rating: 4.7,
+    reviewCount: 134,
+    image: 'https://images.unsplash.com/photo-1576013556822-5eee5e5c8a60?w=600&q=80',
+    tags: ['discount'],
+    category: 'sympathy',
+  },
+  {
+    id: 'bloom-004',
+    name: 'Wildflower Meadow',
+    description: 'An eclectic mix of seasonal wildflowers in warm oranges, yellows, and pinks.',
+    price: 49.99,
+    rating: 4.6,
+    reviewCount: 98,
+    image: 'https://images.unsplash.com/photo-1567696153791-53d0e6c95964?w=600&q=80',
+    tags: ['eco-friendly'],
+    category: 'congratulations',
+  },
+  {
+    id: 'bloom-005',
+    name: 'Pure White Elegance',
+    description: 'Classic white roses, lilies, and orchids arranged for timeless sophistication.',
+    price: 79.99,
+    originalPrice: 99.99,
+    rating: 4.9,
+    reviewCount: 312,
+    image: 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=600&q=80',
+    tags: ['best-seller', 'discount'],
+    category: 'wedding',
+  },
+  {
+    id: 'bloom-006',
+    name: 'Sunset Serenade',
+    description: 'A breathtaking mix of peach roses, orange lilies, and coral carnations.',
+    price: 74.99,
+    rating: 4.8,
+    reviewCount: 167,
+    image: 'https://images.unsplash.com/photo-1589128777073-2636ae0e1f3d?w=600&q=80',
+    tags: ['popular'],
+    category: 'anniversary',
+  },
+  {
+    id: 'bloom-007',
+    name: 'Pink Paradise',
+    description: 'A playful arrangement of pink peonies, tulips, and spray roses in a pink wrap.',
+    price: 59.99,
+    rating: 4.7,
+    reviewCount: 145,
+    image: 'https://images.unsplash.com/photo-1589128777073-2636ae0e1f3d?w=600&q=80',
+    tags: [],
+    category: "mothers-day",
+  },
+  {
+    id: 'bloom-008',
+    name: 'Congratulations! Bouquet',
+    description: 'A celebratory mix of bright gerberas, sunflowers, and daisies in a festive wrap.',
+    price: 44.99,
+    rating: 4.5,
+    reviewCount: 89,
+    image: 'https://images.unsplash.com/photo-1589128777073-2635ae0e1f3d?w=600&q=80',
+    tags: ['eco-friendly'],
+    category: 'graduation',
+  },
+];
+
+export const whyChooseUs: WhyChooseItem[] = [
+  {
+    icon: 'Flower2',
+    title: 'Fresh Daily',
+    description: 'Our flowers are sourced fresh every morning from the finest growers around the world.',
+  },
+  {
+    icon: 'Recycle',
+    title: 'Eco Packaging',
+    description: 'We use 100% biodegradable and recyclable packaging for all our deliveries.',
+  },
+  {
+    icon: 'Truck',
+    title: 'Same Day Delivery',
+    description: 'Order before 2 PM and enjoy same-day delivery within the city limits.',
+  },
+  {
+    icon: 'UserCheck',
+    title: 'Premium Florists',
+    description: 'Our master florists have an average of 10+ years of experience in floral design.',
+  },
+  {
+    icon: 'ShieldCheck',
+    title: '100% Fresh Guarantee',
+    description: 'Not satisfied? We will replace your bouquet or refund your money, no questions asked.',
+  },
+  {
+    icon: 'Headphones',
+    title: '24/7 Support',
+    description: 'Our friendly support team is available around the clock to help with your orders.',
+  },
+];
+
+export const reviews: Review[] = [
+  {
+    id: 'rev-001',
+    name: 'Sarah Johnson',
+    avatar: 'https://i.pravatar.cc/150?img=1',
+    rating: 5,
+    text: 'The Eternal Rose Garden bouquet was absolutely breathtaking! The roses were fresh and perfectly arranged. My girlfriend loved them!',
+    date: '2025-12-15',
+  },
+  {
+    id: 'rev-002',
+    name: 'Michael Chen',
+    avatar: 'https://i.pravatar.cc/150?img=2',
+    rating: 5,
+    text: 'Ordered for my mom on Mother\'s Day and the delivery was on time. The flowers were even more beautiful than the pictures!',
+    date: '2025-11-20',
+  },
+  {
+    id: 'rev-003',
+    name: 'Emily Rodriguez',
+    avatar: 'https://i.pravatar.cc/150?img=3',
+    rating: 4,
+    text: 'Beautiful arrangements and eco-friendly packaging. The Lavender Dreams bouquet was so calming and elegant.',
+    date: '2025-10-05',
+  },
+  {
+    id: 'rev-004',
+    name: 'David Kim',
+    avatar: 'https://i.pravatar.cc/150?img=4',
+    rating: 5,
+    text: 'Best flower service in town! Same-day delivery saved me when I forgot our anniversary. The bouquet was stunning.',
+    date: '2025-09-28',
+  },
+  {
+    id: 'rev-005',
+    name: 'Jessica Taylor',
+    avatar: 'https://i.pravatar.cc/150?img=5',
+    rating: 5,
+    text: 'I\'ve been a regular customer for over a year now. The quality is consistently exceptional. Highly recommend!',
+    date: '2025-09-12',
+  },
+  {
+    id: 'rev-006',
+    name: 'James Wilson',
+    avatar: 'https://i.pravatar.cc/150?img=6',
+    rating: 4,
+    text: 'The Wildflower Meadow bouquet brought so much joy to my friend\'s graduation party. Will definitely order again.',
+    date: '2025-08-30',
+  },
+];
+
+export const instagramPosts = [
+  { id: 'ig-1', image: 'https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=400&q=80', likes: 1234 },
+  { id: 'ig-2', image: 'https://images.unsplash.com/photo-1599741772496-2ce47a1f5eb4?w=400&q=80', likes: 987 },
+  { id: 'ig-3', image: 'https://images.unsplash.com/photo-1576018576822-5eee5e2c8a60?w=400&q=80', likes: 1567 },
+  { id: 'ig-4', image: 'https://images.unsplash.com/photo-1567696153797-53d0e6c3ba4?w=400&q=80', likes: 876 },
+  { id: 'ig-5', image: 'https://images.unsplash.com/photo-1593246049226-d77a6b8c3e3a?w=400&q=80', likes: 2103 },
+  { id: 'ig-6', image: 'https://images.unsplash.com/photo-1589128777073-2635ae0e1f3d?w=400&q=80', likes: 654 },
+  { id: 'ig-7', image: 'https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=400&q=80', likes: 1432 },
+  { id: 'ig-8', image: 'https://images.unsplash.com/photo-1599741772496-2ce47a1f5eb4?w=400&q=80', likes: 789 },
+];
+
+export const footerLinks: FooterLink[] = [
+  {
+    title: 'Shop',
+    links: [
+      { label: 'All Bouquets', href: '/shop' },
+      { label: 'Birthday', href: '/shop?category=birthday' },
+      { label: 'Anniversary', href: '/shop?category=anniversary' },
+      { label: 'Love & Romance', href: '/shop?category=love' },
+      { label: 'Sympathy', href: '/shop?category=sympathy' },
+      { label: 'Wedding', href: '/shop?category=wedding' },
+    ],
+  },
+  {
+    title: 'Company',
+    links: [
+      { label: 'About Us', href: '/about' },
+      { label: 'Our Story', href: '/about#story' },
+      { label: 'Careers', href: '/careers' },
+      { label: 'Press', href: '/press' },
+      { label: 'Blog', href: '/blog' },
+    ],
+  },
+  {
+    title: 'Support',
+    links: [
+      { label: 'Contact Us', href: '/contact' },
+      { label: 'FAQ', href: '/faq' },
+      { label: 'Shipping Policy', href: '/shipping' },
+      { label: 'Return Policy', href: '/returns' },
+      { label: 'Track Order', href: '/track' },
+    ],
+  },
+  {
+    title: 'Connect',
+    links: [
+      { label: 'Instagram', href: '#' },
+      { label: 'Facebook', href: '#' },
+      { label: 'Pinterest', href: '#' },
+      { label: 'Twitter', href: '#' },
+      { label: 'TikTok', href: '#' },
+    ],
+  },
+];
